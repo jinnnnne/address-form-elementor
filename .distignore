@@ -2,3 +2,4 @@
 .codex/
 .git/
 skills-lock.json
+.gitignore
